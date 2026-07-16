@@ -14,3 +14,6 @@ Before running this project, ensure you have the following installed:
 
 ## Getting Started
 To run this project locally, clone the repository and open `index.html` in your browser.
+
+---
+*Verified and structured in collaboration with Gemini on July 16, 2026.*
